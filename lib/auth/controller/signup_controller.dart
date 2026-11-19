@@ -28,10 +28,8 @@ class SignupController extends GetxController {
   // ─────────────────── Validation ─────────────────────────
   String? _validate() {
     final name = nameController.text.trim();
-    final phone = phoneController.text.trim();
     final email = emailController.text.trim();
     final password = passwordController.text.trim();
-    final address = addressController.text.trim();
 
     if (name.isEmpty) return 'Please enter your name.';
     if (email.isEmpty) return 'Please enter your email.';

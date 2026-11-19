@@ -253,6 +253,7 @@ class NetworkCaller extends GetxService {
         message = 'Invalid SSL certificate. Connection is not secure.';
         break;
       case DioExceptionType.unknown:
+      default:
         message = e.message ?? 'An unexpected network error occurred.';
         break;
     }
